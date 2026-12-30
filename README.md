@@ -143,4 +143,12 @@ tar1090_972の差分取り込みの効率化
 - GitHubのWinローカルディレクトリで、wiedehopf氏のリポジトリにて、tar1090_972のBaseとしたものをtar1090_base、最新版（差分取り込み対象）をtar1090_upとする
 
 
+## 補足３
+サーバファイルの更新手順
 
+1. /etc/lighttpd/conf-enabled/88-tar109a.conf ファイルを別のディレクトリに退避する
+2. systemctl reload lighttpd
+3. curl -LO https://raw.githubusercontent.com/oki098972/modforkoj/main/html/config.js
+4. curl -LO https://raw.githubusercontent.com/oki098972/modforkoj/main/html/script.js
+5. 1で退避したファイルを元の場所に戻す
+6. systemctl reload lighttpd
